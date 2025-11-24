@@ -1,0 +1,14 @@
+.npmignore
+README.md
+api.ts
+base.ts
+common.ts
+configuration.ts
+docs/AuthenticationControllerApi.md
+docs/CreateUserDto.md
+docs/UserControllerApi.md
+docs/UserDto.md
+git_push.sh
+package.json
+tsconfig.esm.json
+tsconfig.json
